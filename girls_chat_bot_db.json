@@ -1,0 +1,45 @@
+{
+    "users": {},
+    "stats": {
+        "total_users": 0,
+        "users_with_phone": 0,
+        "total_find_clicks": 0
+    },
+    "girls_profiles": [
+        {
+            "id": 1,
+            "name": "Sophia",
+            "age": 22,
+            "country": "USA",
+            "description": "Love traveling and photography"
+        },
+        {
+            "id": 2,
+            "name": "Emma",
+            "age": 24,
+            "country": "Canada",
+            "description": "Art lover and foodie"
+        },
+        {
+            "id": 3,
+            "name": "Olivia",
+            "age": 21,
+            "country": "UK",
+            "description": "Student and bookworm"
+        },
+        {
+            "id": 4,
+            "name": "Ava",
+            "age": 23,
+            "country": "Australia",
+            "description": "Fitness enthusiast"
+        },
+        {
+            "id": 5,
+            "name": "Isabella",
+            "age": 25,
+            "country": "Spain",
+            "description": "Dancer and music lover"
+        }
+    ]
+}
